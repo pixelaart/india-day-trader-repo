@@ -1,0 +1,19 @@
+{
+  "_note": "Statutory + exchange rates as fractions of turnover. STT rows are verified for rates effective 1 April 2026 (Finance Act 2026, NSE circular 31 Mar 2026). Exchange transaction, stamp and SEBI rows are typical NSE values and are NOT re-verified: confirm against your broker's brokerage calculator and edit here. GST applies to brokerage + exchange charges + SEBI fee.",
+  "verified": {"stt": "2026-04-01"},
+  "gst": 0.18,
+  "sebi_per_crore": 10,
+  "segments": {
+    "equity_intraday": {"stt_sell": 0.00025, "stt_buy": 0, "txn": 0.0000297, "stamp_buy": 0.00003},
+    "equity_delivery": {"stt_sell": 0.001,   "stt_buy": 0.001, "txn": 0.0000297, "stamp_buy": 0.00015},
+    "futures":         {"stt_sell": 0.0005,  "stt_buy": 0, "txn": 0.0000173, "stamp_buy": 0.00002},
+    "options":         {"stt_sell": 0.0015,  "stt_buy": 0, "txn": 0.0003503, "stamp_buy": 0.00003}
+  },
+  "options_exercise_stt": 0.0015,
+  "brokerage": {
+    "equity_intraday": {"flat": 20, "pct": 0.0003},
+    "equity_delivery": {"flat": 0,  "pct": 0},
+    "futures":         {"flat": 20, "pct": 0},
+    "options":         {"flat": 20, "pct": 0}
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+trader_in/
+tests/*.json
+.env
+config.json

@@ -1,0 +1,14 @@
+# One symbol per line. NIFTY, BANKNIFTY, FINNIFTY, SENSEX map to the index tickers.
+# Plain names get .NS added (Yahoo's NSE suffix). Edit this list: index constituents change.
+NIFTY
+BANKNIFTY
+RELIANCE
+TCS
+HDFCBANK
+ICICIBANK
+INFY
+SBIN
+AXISBANK
+LT
+ITC
+BHARTIARTL
